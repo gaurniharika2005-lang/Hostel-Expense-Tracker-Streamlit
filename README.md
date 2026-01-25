@@ -79,6 +79,12 @@ streamlit run app.py
 The model was trained using historical expense data and saved as a `.pkl` file for reuse in the Streamlit app.
 
 ---
+## 🎥 Project Demo Video
+
+▶️ Watch the working demo of the Hostel Expense Tracker here:  
+🔗 [Click to watch demo video](https://drive.google.com/file/d/1tgS0P-H6PkCkaAj-HsR2gVz48NF8TnuU/view?usp=drive_link)
+
+
 
 ## 📊 Dataset
 
